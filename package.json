@@ -1,0 +1,76 @@
+{
+  "name": "webpay-next",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Transbank Webpay Plus with first-class Next.js App Router support",
+  "keywords": [
+    "transbank",
+    "webpay",
+    "webpay-plus",
+    "chile",
+    "payments",
+    "nextjs",
+    "next.js",
+    "app-router",
+    "server-actions",
+    "typescript"
+  ],
+  "homepage": "https://github.com/freyesperales/webpay-next",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/freyesperales/webpay-next.git"
+  },
+  "bugs": "https://github.com/freyesperales/webpay-next/issues",
+  "license": "MIT",
+  "author": "Francisco Reyes <freyesperales@users.noreply.github.com> (https://github.com/freyesperales)",
+  "type": "module",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./next": {
+      "types": "./dist/next/index.d.ts",
+      "import": "./dist/next/index.js",
+      "require": "./dist/next/index.cjs"
+    }
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "dev": "tsup --watch",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "typecheck": "tsc --noEmit",
+    "lint": "tsc --noEmit",
+    "prepublishOnly": "npm run build && npm run test"
+  },
+  "devDependencies": {
+    "@types/node": "^22.10.0",
+    "next": "^16.0.0",
+    "tsup": "^8.3.5",
+    "typescript": "^5.7.2",
+    "vitest": "^2.1.8"
+  },
+  "peerDependencies": {
+    "next": ">=14.0.0"
+  },
+  "peerDependenciesMeta": {
+    "next": {
+      "optional": true
+    }
+  },
+  "engines": {
+    "node": ">=18.17.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}
